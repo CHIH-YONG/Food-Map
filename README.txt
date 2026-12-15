@@ -37,3 +37,5 @@ https://developers.google.com/maps/documentation/places/web-service/policies
 Node JavaScript 語法通過。Chromium 以本機 HTML 注入與模擬儲存測試 22/368、候選格式、日期、重複、拒絕 rating 欄位、無 API 帶入條件、四星與營業狀態門檻。環境阻擋實際網頁導覽，未驗證網站 fetch、真實 API 或 iPhone。
 
 【V0.5.0】行政區採地址前綴嚴格辨識、篩選偏好本機保存、同一工作階段可自願保存受限制金鑰、手動補充搜尋、價格排序、四色地圖標記。Google 結果一鍵仍使用 Google Maps；Apple / 高德支援獨立輸入目的地，避免混用資料。已完成 JavaScript 語法與七項品質判定測試，未執行真實 Google API 或 iPhone 操作測試。
+
+【V0.5.1 額度防護】首頁顯示搜尋、詳細查驗及地圖載入用量。安全上限 800/800/1000，80% 黃色、90% 紅色，任一達上限鎖住全部新增 API 請求，跨頁讀取用量，Web Locks 協調寫入，無法驗證紀錄時停止。跨月時保守合計台灣與美國太平洋月份。不能取代 Google Cloud 實際帳單限制。未確認硬性配額不得啟用。詳見 ZERO_COST.md。
