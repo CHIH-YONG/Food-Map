@@ -1,5 +1,5 @@
 'use strict';
-const CACHE='bolu-travel-shell-v1.7.0';
+const CACHE='bolu-travel-shell-v1.7.1';
 const root=new URL(self.registration.scope);
 const shell=new URL('./index.html',root).href;
 const assets=['./index.html','./manifest.webmanifest','./icon.svg','./icon-180.png','./icon-192.png','./icon-512.png'].map(p=>new URL(p,root).href);
